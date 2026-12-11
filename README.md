@@ -17,26 +17,6 @@ Linux Configuration Specialist at [VoCoVo](https://vocovo.com) — building and 
 
 ---
 
-### 🚢 VoyageTrail
-
-[**voyagetrail.app**](https://voyagetrail.app) — a cruise tracking app powered by real AIS satellite data. Currently in closed beta.
-
-The pitch: there's [Flighty](https://flighty.com) for flights and plenty of options for shipping freight, but nothing built specifically for cruise passengers and enthusiasts who want to follow ships properly. VoyageTrail fills that gap — live GPS tracking, historical voyage routes, port call history, and itinerary context, all in one place.
-
-**The stack (generic)**
-
-- **Frontend** — modern JS framework deployed on edge infrastructure
-- **Backend** — lightweight self-hostable BaaS, extended with custom logic
-- **Data** — third-party AIS satellite provider, normalised against UN/LOCODE
-- **Email / support / status** — best-in-class managed services for transactional mail, customer support, and status reporting
-- **Infra** — staging in my home lab, production on the edge
-
-**What I've built solo**
-
-Custom port-matching against UN/LOCODE, a UK sole trader entity for white-labelling deals, beta tester onboarding, branding, the support stack from scratch, and all the unglamorous bits — billing, terms of service, marketing copy. It's been a crash course in everything outside the engineering work.
-
----
-
 ### 🏠 home lab
 
 A small but properly-architected production environment I run from home. It's where I prototype anything I want to take to work, break things on purpose, and host my side projects.
